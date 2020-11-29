@@ -1,1 +1,1 @@
-Welcome to the pronto wiki!
+[Doc](https://github.com/itsurnqn/pronto/wiki/Documentaci%C3%B3n-Odoo)
